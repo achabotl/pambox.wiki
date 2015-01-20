@@ -46,3 +46,11 @@ You should now have a working pambox installation. To test if everything worked 
 Next time you want to use pambox from the terminal, you just have to activate your pambox environment:
 
     $ source activate pambox-env
+
+## Installing for development
+
+If you intend to add features to pambox, you should install it using the following command (instead of `python setup.py install`:
+
+    $ python setup.py develop
+
+This command adds a link to the pambox folder in the Python path. This means that your python environment will be aware of the changes you make to pambox, without requiring that you reinstall it every time you make a change.
