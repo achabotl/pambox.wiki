@@ -1,6 +1,8 @@
 We recommend using [conda](http://conda.pydata.org) to install the requirements for using pambox. The following procedure should give you a functioning python environment where you can use pambox.
 
-Install the [miniconda](http://conda.pydata.org/miniconda.html) version for you platform. It's a minimal installation of python that simplifies the installation of all the scientific packages. On Mac and Linux, it can be done from the terminal:
+Install the [miniconda](http://conda.pydata.org/miniconda.html) version for you platform. It's a minimal installation of python that simplifies the installation of all the scientific packages. On Linux and Amc, it can be done from the terminal.
+
+**Note**: On the Mac, you must replace the download link with the Mac OS X installer link on the [Downloads](http://conda.pydata.org/miniconda.html) page.
 
     $ wget http://repo.continuum.io/miniconda/Miniconda-latest-Linux-x86_64.sh -O miniconda.sh 
     $ chmod +x miniconda.sh
